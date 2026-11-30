@@ -2,6 +2,8 @@
 
 Claude Code replies you can read at a glance.
 
+**English** | [မြန်မာ](README.my.md)
+
 ## status-reply
 
 Claude writes **every reply** in six fixed sections (a session-start hook makes this the default, no need to ask):
@@ -16,6 +18,32 @@ Claude writes **every reply** in six fixed sections (a session-start hook makes 
 For a message in Burmese the headings are Burmese too: **[အဓိကအချက်]**, **[စောင့်နေတုန်း]**, **[ပြီးသွားတဲ့ဟာတွေ]**, **[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]**, **[နောက်ထပ်လုပ်ဖို့]**, **[team ကို share ရမယ့်ဟာတွေ]**.
 
 Each section has at most 5 short bullets, so a reply reads in under 30 seconds. It is written for people who skim or find long text hard to follow (for example ADHD), without dropping anything important: detail goes in links and PRs.
+
+### Before and after
+
+Before (a typical reply):
+
+> I looked into the failing build. It turns out the test suite was failing because the date helper was using the local timezone, so I changed it to use UTC and re-ran everything. All 412 tests pass now and I pushed the fix to the branch. While I was there I also noticed the README still mentions the old install command, so you might want to update that, and it may be worth letting the others know the build is green again since they were blocked on it. Next I'm planning to look at the slow login page.
+
+After (with status-reply):
+
+> **[key point]**
+> **The build is green again; the team can merge.**
+>
+> **[waiting]**
+> - Nothing.
+>
+> **[finished]**
+> - Fixed the failing tests: the date helper now uses UTC (412 passed).
+>
+> **[what i have to do]**
+> - **Update** the old install command in README.
+>
+> **[next steps]**
+> - Look at the slow login page.
+>
+> **[what to tell team]**
+> - "Build is green again, you're unblocked."
 
 ### Install
 
@@ -34,6 +62,14 @@ Start a new session: every reply now uses the six sections. Asking "status" or "
 /plugin marketplace update glance-reply
 ```
 
+### Turn off or remove
+
+```
+/plugin disable status-reply@glance-reply     # turn off, keep installed
+/plugin enable status-reply@glance-reply      # turn back on
+/plugin uninstall status-reply@glance-reply   # remove
+```
+
 ### Moving from the old name (claude-skills / team-skills)
 
 ```
@@ -42,3 +78,11 @@ Start a new session: every reply now uses the six sections. Asking "status" or "
 /plugin marketplace add agkyawpai/glance-reply
 /plugin install status-reply@glance-reply
 ```
+
+### Privacy
+
+The plugin is only text: a skill file and a session-start hook that prints a local Markdown file (`hooks/reply-format.md`). It makes no network calls and collects nothing.
+
+### License
+
+MIT: free to use, change and share. See [LICENSE](LICENSE) and [CHANGELOG](CHANGELOG.md).

@@ -1,0 +1,37 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JSON files and plugin fields
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys
+          bad = False
+          for p in pathlib.Path('.').rglob('*.json'):
+              if '.git' in p.parts:
+                  continue
+              try:
+                  json.loads(p.read_text(encoding='utf-8'))
+                  print('ok  ', p)
+              except Exception as e:
+                  print('FAIL', p, e)
+                  bad = True
+          market = json.loads(pathlib.Path('.claude-plugin/marketplace.json').read_text(encoding='utf-8'))
+          for plugin in market['plugins']:
+              root = pathlib.Path(plugin['source'])
+              meta = json.loads((root / '.claude-plugin/plugin.json').read_text(encoding='utf-8'))
+              if meta.get('name') != plugin['name'] or not meta.get('version'):
+                  print('FAIL', root, 'name or version mismatch')
+                  bad = True
+          sys.exit(1 if bad else 0)
+          PY

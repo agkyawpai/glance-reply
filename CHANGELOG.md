@@ -1,0 +1,34 @@
+# Changelog
+
+All versions are of the `status-reply` plugin.
+
+## 1.4.0 — 2026-11-30
+
+- New **[key point]** section first: one bold line, the most important thing.
+- New **[next steps]** section: what Claude will do next.
+- Repo renamed from `claude-skills` to `glance-reply`; marketplace renamed from `team-skills` to `glance-reply`.
+- MIT license; README in Myanmar too.
+
+## 1.3.2 — 2026-11-30
+
+- New Burmese headings.
+
+## 1.3.1 — 2026-11-30
+
+- The session-start reminder carries the focus rules too.
+
+## 1.3.0 — 2026-11-30
+
+- Focus rules for readers who skim (including ADHD): bold top line, at most 5 bullets per section, about 15 words per bullet.
+
+## 1.2.0 — 2026-11-30
+
+- Burmese headings for Burmese messages.
+
+## 1.1.0 — 2026-11-30
+
+- Every reply uses the format (session-start hook), not only status questions.
+
+## 1.0.0 — 2026-11-30
+
+- First version: four-section status replies.
