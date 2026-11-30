@@ -20,10 +20,10 @@ Start with **one bold line**: the single most important thing right now (a decis
 
 When the user writes in Burmese (Myanmar), use these headings, in the same order, and write the bullets in Burmese:
 
-**[စောင့်နေဆဲ]**
-**[ပြီးသွားပြီ]**
-**[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]**
-**[အဖွဲ့ကို ပြောရမယ့်ဟာ]**
+**[စောင့်နေတုန်း]**
+**[ပြီးသွားတဲ့ဟာတွေ]**
+**[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]**
+**[team ကို share ရမယ့်ဟာတွေ]**
 
 They mean waiting, finished, what I have to do, and what to tell the team. Keep names, PR numbers, file names and commands as they are.
 

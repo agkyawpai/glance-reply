@@ -11,7 +11,7 @@ Claude writes **every reply** in four fixed sections (a session-start hook makes
 - **[what i have to do]**: actions only you can take
 - **[what to tell team]**: what to pass on to colleagues, ready to copy
 
-For a message in Burmese the headings are Burmese too: **[စောင့်နေဆဲ]**, **[ပြီးသွားပြီ]**, **[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]**, **[အဖွဲ့ကို ပြောရမယ့်ဟာ]**.
+For a message in Burmese the headings are Burmese too: **[စောင့်နေတုန်း]**, **[ပြီးသွားတဲ့ဟာတွေ]**, **[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]**, **[team ကို share ရမယ့်ဟာတွေ]**.
 
 Every reply starts with one bold line (the most important thing), then the four sections with at most 5 short bullets each, so it reads in under 30 seconds. It is written for people who skim or find long text hard to follow (for example ADHD), without dropping anything important: detail goes in links and PRs.
 

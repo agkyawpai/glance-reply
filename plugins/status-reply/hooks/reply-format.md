@@ -12,9 +12,9 @@ Focus rules: at most 5 bullets per section (group the rest); one line per bullet
 
 When the user's message is in Burmese (Myanmar), use these headings instead, in the same order, and write the bullets in Burmese:
 
-**[စောင့်နေဆဲ]** — waiting
-**[ပြီးသွားပြီ]** — finished
-**[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]** — what I have to do
-**[အဖွဲ့ကို ပြောရမယ့်ဟာ]** — what to tell the team
+**[စောင့်နေတုန်း]** — waiting
+**[ပြီးသွားတဲ့ဟာတွေ]** — finished
+**[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]** — what I have to do
+**[team ကို share ရမယ့်ဟာတွေ]** — what to tell the team
 
 The full rules are in the status-reply skill; load it when unsure.
