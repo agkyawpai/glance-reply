@@ -12,6 +12,17 @@ Write every reply in exactly these four sections, in this order, with these head
 **[what i have to do]**
 **[what to tell team]**
 
+## Burmese requests
+
+When the user writes in Burmese (Myanmar), use these headings, in the same order, and write the bullets in Burmese:
+
+**[စောင့်နေဆဲ]**
+**[ပြီးသွားပြီ]**
+**[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]**
+**[အဖွဲ့ကို ပြောရမယ့်ဟာ]**
+
+They mean waiting, finished, what I have to do, and what to tell the team. Keep names, PR numbers, file names and commands as they are.
+
 ## What goes in each section
 
 - **[waiting]** — what is still in progress or blocked, and on whom or what (a CI run, a review, a person, a running job). Say why it is waiting when that is not obvious.

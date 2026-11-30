@@ -11,6 +11,8 @@ Claude writes **every reply** in four fixed sections (a session-start hook makes
 - **[what i have to do]**: actions only you can take
 - **[what to tell team]**: what to pass on to colleagues, ready to copy
 
+For a message in Burmese the headings are Burmese too: **[စောင့်နေဆဲ]**, **[ပြီးသွားပြီ]**, **[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]**, **[အဖွဲ့ကို ပြောရမယ့်ဟာ]**.
+
 ### Install
 
 In Claude Code:

@@ -1,6 +1,6 @@
 {
   "name": "status-reply",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Every reply in four fixed sections: waiting, finished, what I have to do, what to tell the team (a session-start hook makes it the default).",
   "author": {
     "name": "agkyawpai"
