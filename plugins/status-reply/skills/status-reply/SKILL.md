@@ -1,0 +1,46 @@
+---
+name: status-reply
+description: Write every progress or status reply in four fixed sections — [waiting], [finished], [what i have to do], [what to tell team] — so a busy person sees at a glance what is pending, what is done, what needs them, and what to pass on. Use for loop / check-in replies, end-of-task updates, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
+---
+
+# Status reply
+
+Answer status and progress questions in exactly these four sections, in this order, with these headings:
+
+**[waiting]**
+**[finished]**
+**[what i have to do]**
+**[what to tell team]**
+
+## What goes in each section
+
+- **[waiting]** — what is still in progress or blocked, and on whom or what (a CI run, a review, a person, a running job). Say why it is waiting when that is not obvious.
+- **[finished]** — what was completed since the last reply. Name the item (PR number, file, task) and the result in a few words. No process narration.
+- **[what i have to do]** — only actions the reader must take themselves (approve, decide, answer, log in, restart something). If there are none, write "Nothing." Put the most urgent first.
+- **[what to tell team]** — what the reader should pass on to colleagues, ready to copy. If it is already posted where the team reads it, say so and write "Nothing to paste." If nothing, write "Nothing."
+
+## Writing rules
+
+- Short bullets, plain English, one idea per bullet. Lead with the item, then the state: "#103 merged", "#92 pushing, tests running".
+- Name things exactly (PR numbers, file names, commands) so the reader can act without asking.
+- Use a sub-bullet only when an item has two or three separate parts; never more than one level of nesting.
+- Keep each section to what changed or matters now. Do not repeat items that have not moved unless they are blocking the reader.
+- Never put an action for the reader in [waiting] or [finished]; it belongs in [what i have to do].
+- When nothing at all happened, say so in one line under [finished] ("Nothing new this round.") and keep the other sections minimal.
+- Be honest: if something failed, say it failed and what happens next; do not soften it.
+
+## Example
+
+**[waiting]**
+- #92: pushing; the pre-push tests are running.
+- Dev 1's review of #116.
+
+**[finished]**
+- #103 merged.
+- Discount codes A1 opened as #117 (2,058 tests passed).
+
+**[what i have to do]**
+- Approve #79 when its CI is green.
+
+**[what to tell team]**
+- Nothing to paste; the proposals are on the team thread.

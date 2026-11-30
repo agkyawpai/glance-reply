@@ -1,0 +1,16 @@
+{
+  "name": "team-skills",
+  "owner": {
+    "name": "agkyawpai"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for our team: shared reply formats and working habits."
+  },
+  "plugins": [
+    {
+      "name": "status-reply",
+      "source": "./plugins/status-reply",
+      "description": "Status and progress replies in four fixed sections: waiting, finished, what I have to do, what to tell the team."
+    }
+  ]
+}

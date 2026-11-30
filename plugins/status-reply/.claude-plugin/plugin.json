@@ -1,0 +1,5 @@
+{
+  "name": "status-reply",
+  "version": "1.0.0",
+  "description": "Status and progress replies in four fixed sections: waiting, finished, what I have to do, what to tell the team."
+}
