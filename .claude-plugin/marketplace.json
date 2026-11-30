@@ -10,7 +10,7 @@
     {
       "name": "status-reply",
       "source": "./plugins/status-reply",
-      "description": "Every reply in six short sections: key point, waiting, finished, what I have to do, next steps, what to tell the team."
+      "description": "Every reply in up to six short sections: key point, waiting, finished, what I have to do, next steps, what to tell the team."
     }
   ]
 }

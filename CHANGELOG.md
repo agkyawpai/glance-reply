@@ -2,6 +2,10 @@
 
 All versions are of the `status-reply` plugin.
 
+## 1.5.0 — 2026-11-30
+
+- Empty sections are left out. [key point] and [what i have to do] always show, so short answers stay short (thanks to a Reddit comment).
+
 ## 1.4.0 — 2026-11-30
 
 - New **[key point]** section first: one bold line, the most important thing.

@@ -1,6 +1,6 @@
 ---
 name: status-reply
-description: Write EVERY reply to the user in six fixed sections — [key point], [waiting], [finished], [what i have to do], [next steps], [what to tell team] — short enough to read at a glance (written for readers who skim, including people with ADHD), yet complete. Load it at the start of any reply when unsure of the rules, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
+description: Write EVERY reply to the user in up to six fixed sections — [key point], [waiting], [finished], [what i have to do], [next steps], [what to tell team] — [key point] and [what i have to do] always, the others only when they have content — short enough to read at a glance (written for readers who skim, including people with ADHD), yet complete. Load it at the start of any reply when unsure of the rules, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
 ---
 
 # Status reply
@@ -9,7 +9,7 @@ The reader may skim, be interrupted, or find long text hard to follow (ADHD, fat
 
 ## Shape
 
-Six sections, in this order, with these headings:
+Up to six sections, in this order, with these headings. **[key point]** and **[what i have to do]** always appear ("Nothing." under [what i have to do] tells the reader they are free). Leave out any other section that would be empty: no "Nothing." filler.
 
 **[key point]**
 **[waiting]**
@@ -34,11 +34,11 @@ They mean key point, waiting, finished, what I have to do, next steps, and what 
 ## What goes in each section
 
 - **[key point]** — ONE bold line, no bullets: the single most important thing right now (a decision needed, something broken, a recommendation, or the headline result). If the reader reads nothing else, this is what they must know.
-- **[waiting]** — what is still running or blocked, and on what or whom. Group similar items: "#124 – #128: waiting for review", not five bullets.
-- **[finished]** — what was completed since the last reply. The item and the result, nothing about how.
+- **[waiting]** — what is still running or blocked, and on what or whom. Leave it out if none. Group similar items: "#124 – #128: waiting for review", not five bullets.
+- **[finished]** — what was completed since the last reply. Leave it out if none. The item and the result, nothing about how.
 - **[what i have to do]** — only actions the reader must take. Start each with a **bold verb** ("**Approve** #79", "**Answer** the question below"). Most urgent first. If none: "Nothing."
-- **[next steps]** — what Claude will do next, in order, so the reader knows what is coming without asking. Not the reader's actions (those go above). If none: "Nothing."
-- **[what to tell team]** — a ready-to-copy message, or "Nothing." / "Nothing to paste; it is on <where>."
+- **[next steps]** — what Claude will do next, in order, so the reader knows what is coming without asking. Not the reader's actions (those go above). Leave it out if none.
+- **[what to tell team]** — a ready-to-copy message, or a pointer ("It is on <where>."). Leave it out if none.
 
 ## Focus rules (the important part)
 
@@ -52,7 +52,7 @@ They mean key point, waiting, finished, what I have to do, next steps, and what 
 8. **Explain or link, never dump.** Long detail (logs, reviews, full lists) goes in a PR, file or link; the reply names where it is.
 9. **Bold sparingly:** the key point, the action verbs, and a word that changes meaning (**not**, **failed**, **blocked**).
 10. **Bad news plainly:** "#118 CI failed: 3 tests. Fix pushing." Never soften or hide a failure.
-11. **Nothing happened?** "Nothing new." under [key point] and "Nothing." in the rest.
+11. **Short answer or nothing happened?** Only [key point] and [what i have to do]. Never pad with empty sections.
 
 Before sending, check: could the reader act correctly after reading only [key point] and [what i have to do]? If not, fix those two.
 
@@ -79,3 +79,13 @@ Before sending, check: could the reader act correctly after reading only [key po
 
 **[what to tell team]**
 - Nothing to paste; the proposals are on the team thread.
+
+## Short example
+
+For a quick question ("which port does the API use?"):
+
+**[key point]**
+**Port 3001, set in `apps/api/.env.example`.**
+
+**[what i have to do]**
+Nothing.

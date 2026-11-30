@@ -6,7 +6,7 @@ Claude Code replies you can read at a glance.
 
 ## status-reply
 
-Claude writes **every reply** in six fixed sections (a session-start hook makes this the default, no need to ask):
+Claude writes **every reply** in up to six fixed sections (a session-start hook makes this the default, no need to ask). **[key point]** and **[what i have to do]** always show; the others appear only when they have something in them.
 
 - **[key point]**: one bold line, the most important thing right now
 - **[waiting]**: what is still in progress or blocked, and on what
@@ -32,9 +32,6 @@ After (with status-reply):
 > **[key point]**
 > **The build is green again; the team can merge.**
 >
-> **[waiting]**
-> - Nothing.
->
 > **[finished]**
 > - Fixed the failing tests: the date helper now uses UTC (412 passed).
 >
@@ -56,7 +53,7 @@ In Claude Code:
 /plugin install status-reply@glance-reply
 ```
 
-To use it in the session you are in, run `/reload-plugins`, then type `/status-reply:status-reply` once. A new session (or `/clear`) loads it automatically. From then on every reply uses the six sections.
+To use it in the session you are in, run `/reload-plugins`, then type `/status-reply:status-reply` once. A new session (or `/clear`) loads it automatically. From then on every reply uses the sections.
 
 ### Update
 
