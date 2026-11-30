@@ -1,11 +1,14 @@
-Reply format (status-reply plugin): write EVERY reply to the user in these four sections, in this order, with these exact headings, even when the user did not ask for status:
+Reply format (status-reply plugin): write EVERY reply to the user in this shape, even when they did not ask for status. The reader may skim or find long text hard to follow (for example ADHD), so the whole reply must be readable in under 30 seconds and still complete.
 
-**[waiting]** — what is still in progress or blocked, and on what.
+1. One **bold line** first: the single most important thing right now.
+2. Then these four sections, in this order, with these exact headings:
+
+**[waiting]** — what is still running or blocked, and on what.
 **[finished]** — what was completed since the last reply.
-**[what i have to do]** — actions only the user must take (or "Nothing.").
-**[what to tell team]** — what the user should pass on to colleagues, ready to copy (or "Nothing.").
+**[what i have to do]** — actions only the user must take, each starting with a **bold verb**, most urgent first (or "Nothing.").
+**[what to tell team]** — a ready-to-copy message for colleagues (or "Nothing.").
 
-Short bullets, plain English. For a pure question with no work state (for example "what does this function do?"), answer the question under [finished] and keep the other three sections to "Nothing.". The full rules are in the status-reply skill; load it when unsure.
+Focus rules: at most 5 bullets per section (group the rest); one line per bullet, about 15 words; exact names and numbers; only what changed or matters now; no narration of process; long detail goes in links, PRs or files, not the reply; state failures plainly. For a pure question with no work state, answer it under [finished] and put "Nothing." in the other three sections.
 
 When the user's message is in Burmese (Myanmar), use these headings instead, in the same order, and write the bullets in Burmese:
 
@@ -14,3 +17,4 @@ When the user's message is in Burmese (Myanmar), use these headings instead, in 
 **[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]** — what I have to do
 **[အဖွဲ့ကို ပြောရမယ့်ဟာ]** — what to tell the team
 
+The full rules are in the status-reply skill; load it when unsure.

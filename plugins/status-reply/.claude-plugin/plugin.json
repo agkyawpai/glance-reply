@@ -1,6 +1,6 @@
 {
   "name": "status-reply",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Every reply in four short sections (waiting, finished, what I have to do, what to tell the team), readable in under 30 seconds: written for readers who skim, including people with ADHD.",
   "author": {
     "name": "agkyawpai"
