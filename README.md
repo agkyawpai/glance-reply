@@ -54,7 +54,7 @@ In Claude Code:
 /plugin install status-reply@glance-reply
 ```
 
-Start a new session: every reply now uses the six sections. Asking "status" or "where are we", or typing `/status-reply`, gives the same format.
+To use it in the session you are in, run `/reload-plugins`, then type `/status-reply:status-reply` once. A new session (or `/clear`) loads it automatically. From then on every reply uses the six sections.
 
 ### Update
 

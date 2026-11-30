@@ -54,7 +54,7 @@ Claude Code ထဲမှာ:
 /plugin install status-reply@glance-reply
 ```
 
-Session အသစ် စလိုက်ရင် reply တိုင်း အပိုင်း ၆ ပိုင်းနဲ့ လာပါမယ်။ "status"၊ "where are we" လို့ မေးရင်ဖြစ်ဖြစ်၊ `/status-reply` လို့ ရိုက်ရင်ဖြစ်ဖြစ် ဒီ format နဲ့ပဲ ဖြေပါမယ်။
+အခု session မှာတင် သုံးချင်ရင် `/reload-plugins` ကို run ပြီး `/status-reply:status-reply` ကို တစ်ခါ ရိုက်လိုက်ပါ။ Session အသစ် စရင် (ဒါမှမဟုတ် `/clear` လုပ်ရင်) အလိုအလျောက် အလုပ်လုပ်ပါမယ်။ အဲဒီနောက်ပိုင်း reply တိုင်း အပိုင်း ၆ ပိုင်းနဲ့ လာပါမယ်။
 
 ### Update လုပ်နည်း
 
