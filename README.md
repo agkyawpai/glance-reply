@@ -13,6 +13,8 @@ Claude writes **every reply** in four fixed sections (a session-start hook makes
 
 For a message in Burmese the headings are Burmese too: **[စောင့်နေဆဲ]**, **[ပြီးသွားပြီ]**, **[ကိုယ်တိုင် လုပ်ရမယ့်ဟာ]**, **[အဖွဲ့ကို ပြောရမယ့်ဟာ]**.
 
+Every reply starts with one bold line (the most important thing), then the four sections with at most 5 short bullets each, so it reads in under 30 seconds. It is written for people who skim or find long text hard to follow (for example ADHD), without dropping anything important: detail goes in links and PRs.
+
 ### Install
 
 In Claude Code:

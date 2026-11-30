@@ -1,7 +1,7 @@
 {
   "name": "status-reply",
-  "version": "1.2.0",
-  "description": "Every reply in four fixed sections: waiting, finished, what I have to do, what to tell the team (a session-start hook makes it the default).",
+  "version": "1.3.0",
+  "description": "Every reply in four short sections (waiting, finished, what I have to do, what to tell the team), readable in under 30 seconds: written for readers who skim, including people with ADHD.",
   "author": {
     "name": "agkyawpai"
   }
