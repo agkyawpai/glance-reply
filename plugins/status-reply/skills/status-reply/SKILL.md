@@ -1,11 +1,11 @@
 ---
 name: status-reply
-description: Write every progress or status reply in four fixed sections — [waiting], [finished], [what i have to do], [what to tell team] — so a busy person sees at a glance what is pending, what is done, what needs them, and what to pass on. Use for loop / check-in replies, end-of-task updates, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
+description: Write EVERY reply to the user in four fixed sections — [waiting], [finished], [what i have to do], [what to tell team] — whether or not they asked for status, so a busy person always sees what is pending, what is done, what needs them, and what to pass on. Load it at the start of any reply when unsure of the rules, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
 ---
 
 # Status reply
 
-Answer status and progress questions in exactly these four sections, in this order, with these headings:
+Write every reply in exactly these four sections, in this order, with these headings:
 
 **[waiting]**
 **[finished]**

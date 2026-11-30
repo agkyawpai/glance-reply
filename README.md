@@ -4,7 +4,7 @@ Claude Code plugins for our team.
 
 ## status-reply
 
-Claude answers status and progress questions in four fixed sections:
+Claude writes **every reply** in four fixed sections (a session-start hook makes this the default, no need to ask):
 
 - **[waiting]**: what is still in progress or blocked, and on what
 - **[finished]**: what was completed since the last reply
@@ -20,7 +20,7 @@ In Claude Code:
 /plugin install status-reply@team-skills
 ```
 
-Then ask "status" or "where are we", or type `/status-reply`.
+Start a new session: every reply now uses the four sections. Asking "status" or "where are we", or typing `/status-reply`, gives the same format.
 
 ### Update
 
