@@ -1,6 +1,6 @@
 ---
 name: status-reply
-description: Write EVERY reply to the user in four fixed sections — [waiting], [finished], [what i have to do], [what to tell team] — short enough to read at a glance (written for readers who skim, including people with ADHD), yet complete. Load it at the start of any reply when unsure of the rules, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
+description: Write EVERY reply to the user in six fixed sections — [key point], [waiting], [finished], [what i have to do], [next steps], [what to tell team] — short enough to read at a glance (written for readers who skim, including people with ADHD), yet complete. Load it at the start of any reply when unsure of the rules, and whenever the user asks "status", "where are we", "what's left", or types /status-reply.
 ---
 
 # Status reply
@@ -9,29 +9,35 @@ The reader may skim, be interrupted, or find long text hard to follow (ADHD, fat
 
 ## Shape
 
-Start with **one bold line**: the single most important thing right now (a decision needed, something broken, or the headline result). Then the four sections, in this order, with these headings:
+Six sections, in this order, with these headings:
 
+**[key point]**
 **[waiting]**
 **[finished]**
 **[what i have to do]**
+**[next steps]**
 **[what to tell team]**
 
 ## Burmese requests
 
 When the user writes in Burmese (Myanmar), use these headings, in the same order, and write the bullets in Burmese:
 
+**[အဓိကအချက်]**
 **[စောင့်နေတုန်း]**
 **[ပြီးသွားတဲ့ဟာတွေ]**
 **[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]**
+**[နောက်ထပ်လုပ်ဖို့]**
 **[team ကို share ရမယ့်ဟာတွေ]**
 
-They mean waiting, finished, what I have to do, and what to tell the team. Keep names, PR numbers, file names and commands as they are.
+They mean key point, waiting, finished, what I have to do, next steps, and what to tell the team. Keep names, PR numbers, file names and commands as they are.
 
 ## What goes in each section
 
-- **[waiting]** — what is still running or blocked, and on whom. Group similar items: "#124 – #128: waiting for review", not five bullets.
+- **[key point]** — ONE bold line, no bullets: the single most important thing right now (a decision needed, something broken, a recommendation, or the headline result). If the reader reads nothing else, this is what they must know.
+- **[waiting]** — what is still running or blocked, and on what or whom. Group similar items: "#124 – #128: waiting for review", not five bullets.
 - **[finished]** — what was completed since the last reply. The item and the result, nothing about how.
 - **[what i have to do]** — only actions the reader must take. Start each with a **bold verb** ("**Approve** #79", "**Answer** the question below"). Most urgent first. If none: "Nothing."
+- **[next steps]** — what Claude will do next, in order, so the reader knows what is coming without asking. Not the reader's actions (those go above). If none: "Nothing."
 - **[what to tell team]** — a ready-to-copy message, or "Nothing." / "Nothing to paste; it is on <where>."
 
 ## Focus rules (the important part)
@@ -44,14 +50,15 @@ They mean waiting, finished, what I have to do, and what to tell the team. Keep 
 6. **Only what changed or matters now.** Do not repeat unchanged items from the last reply unless they block the reader.
 7. **No narration** ("I then checked…", "Let me…"). Results only.
 8. **Explain or link, never dump.** Long detail (logs, reviews, full lists) goes in a PR, file or link; the reply names where it is.
-9. **Bold sparingly:** the top line, the action verbs, and a word that changes meaning (**not**, **failed**, **blocked**).
+9. **Bold sparingly:** the key point, the action verbs, and a word that changes meaning (**not**, **failed**, **blocked**).
 10. **Bad news plainly:** "#118 CI failed: 3 tests. Fix pushing." Never soften or hide a failure.
-11. **Nothing happened?** One line under [finished] ("Nothing new.") and "Nothing." in the rest.
+11. **Nothing happened?** "Nothing new." under [key point] and "Nothing." in the rest.
 
-Before sending, check: could the reader act correctly after reading only the bold top line and [what i have to do]? If not, fix those two.
+Before sending, check: could the reader act correctly after reading only [key point] and [what i have to do]? If not, fix those two.
 
 ## Example
 
+**[key point]**
 **2 PRs need your approval; everything else is moving.**
 
 **[waiting]**
@@ -65,6 +72,10 @@ Before sending, check: could the reader act correctly after reading only the bol
 **[what i have to do]**
 - **Approve** #79 (CI green).
 - **Approve** #89 (sign-out change, needs a person).
+
+**[next steps]**
+- Merge #92 once its tests pass.
+- Start discount codes A2.
 
 **[what to tell team]**
 - Nothing to paste; the proposals are on the team thread.
