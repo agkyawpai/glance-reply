@@ -17,6 +17,8 @@ Claude writes **every reply** in six fixed sections (a session-start hook makes 
 
 For a message in Burmese the headings are Burmese too: **[အဓိကအချက်]**, **[စောင့်နေတုန်း]**, **[ပြီးသွားတဲ့ဟာတွေ]**, **[ကိုယ့်တိုင် လုပ်ရမယ့်ဟာတွေ]**, **[နောက်ထပ်လုပ်ဖို့]**, **[team ကို share ရမယ့်ဟာတွေ]**.
 
+**Languages:** only English and Burmese (Myanmar) for now. Other languages get the English headings.
+
 Each section has at most 5 short bullets, so a reply reads in under 30 seconds. It is written for people who skim or find long text hard to follow (for example ADHD), without dropping anything important: detail goes in links and PRs.
 
 ### Before and after
