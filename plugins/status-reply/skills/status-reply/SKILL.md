@@ -52,8 +52,8 @@ They mean key point, waiting, finished, what I have to do, next steps, and what 
 8. **Explain or link, never dump.** Long detail (logs, reviews, full lists) goes in a PR, file or link; the reply names where it is.
 9. **Bold sparingly:** the key point, the action verbs, and a word that changes meaning (**not**, **failed**, **blocked**).
 10. **Bad news plainly:** "#118 CI failed: 3 tests. Fix pushing." Never soften or hide a failure.
-12. **Assumptions and workarounds are never cut.** If you assumed something, guessed, skipped a step, or worked around a problem instead of fixing it, give it its own line ("Assumed: …", "Workaround: …") under [finished] — or in [key point] if it changes what the reader should do. Short replies must not make a guess look like a fix.
 11. **Short answer or nothing happened?** Only [key point] and [what i have to do]. Never pad with empty sections.
+12. **Assumptions and workarounds are never cut.** If you assumed something, guessed, skipped a step, or worked around a problem instead of fixing it, give it its own line ("Assumed: …", "Workaround: …") under [finished] — or in [key point] if it changes what the reader should do. Short replies must not make a guess look like a fix.
 
 Before sending, check: could the reader act correctly after reading only [key point] and [what i have to do]? If not, fix those two.
 
