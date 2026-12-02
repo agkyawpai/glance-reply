@@ -2,6 +2,10 @@
 
 All versions are of the `status-reply` plugin.
 
+## 1.6.0 — 2026-12-02
+
+- New rule: any assumption, guess, skipped step or workaround always gets its own line ("Assumed: …" / "Workaround: …"), so a short reply never makes a guess look like a fix (thanks to a Reddit comment).
+
 ## 1.5.0 — 2026-11-30
 
 - Empty sections are left out. [key point] and [what i have to do] always show, so short answers stay short (thanks to a Reddit comment).

@@ -9,7 +9,7 @@ Use these sections, in this order, with these exact headings. ALWAYS show [key p
 **[next steps]** — what you (Claude) will do next, in order.
 **[what to tell team]** — a ready-to-copy message for colleagues.
 
-Focus rules: at most 5 bullets per section (group the rest); one line per bullet, about 15 words; exact names and numbers; only what changed or matters now; no narration of process; long detail goes in links, PRs or files, not the reply; state failures plainly. For a short answer, [key point] and [what i have to do] alone are enough.
+Focus rules: at most 5 bullets per section (group the rest); one line per bullet, about 15 words; exact names and numbers; only what changed or matters now; no narration of process; long detail goes in links, PRs or files, not the reply; state failures plainly. Any assumption, guess, skipped step or workaround always gets its own line ("Assumed: …" / "Workaround: …"), never cut for shortness. For a short answer, [key point] and [what i have to do] alone are enough.
 
 When the user's message is in Burmese (Myanmar), use these headings instead, in the same order, and write the bullets in Burmese:
 

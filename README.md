@@ -19,6 +19,8 @@ For a message in Burmese the headings are Burmese too: **[အဓိကအချ�
 
 **Languages:** only English and Burmese (Myanmar) for now. Other languages get the English headings.
 
+Any assumption or workaround Claude made always gets its own line ("Assumed: …" / "Workaround: …"), so a short reply never hides a guess.
+
 Each section has at most 5 short bullets, so a reply reads in under 30 seconds. It is written for people who skim or find long text hard to follow (for example ADHD), without dropping anything important: detail goes in links and PRs.
 
 ### Before and after
